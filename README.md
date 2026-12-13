@@ -12,7 +12,9 @@ My areas of interest include cloud infrastructure, Infrastructure as Code, CI/CD
 
 ### 🛠️ Languages and Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=aws,bash,docker,git,jenkins,kubernetes,linux,python,terraform,ansible,grafana](https://skillicons.dev/icons?i=aws,bash,docker,git,jenkins,kubernetes,linux,python,terraform,ansible,grafana)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,bash,docker,git,jenkins,kubernetes,linux,python,terraform,ansible,grafana" />
+</p>
 
 ### 🌱 Currently Exploring
 
