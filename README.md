@@ -1,12 +1,13 @@
 # Hello! 👋
 
-I'm **Tanmay Kadam**, a 2025 Computer Engineering graduate focused on DevOps, Cloud Engineering, and emerging AI technologies.
+I'm **Tanmay Kadam**, a Computer Engineering graduate focused on DevOps, Cloud Engineering, and emerging AI technologies.
 
 I'm interested in building and automating cloud infrastructure, streamlining software delivery, and exploring how AI can improve development and operational workflows.
 
 Currently, I'm developing an end-to-end **DevOps project**, focusing on application containerization, CI/CD automation, cloud infrastructure provisioning, and Kubernetes deployment.
 
-My technical toolkit includes AWS, Linux, Docker, Kubernetes, Jenkins, Terraform, Ansible, Git, Bash, Python, and AI tools.
+My technical toolkit includes 
+- AWS, Linux, Docker, Kubernetes, Jenkins, Terraform, Ansible, Git, Bash, Python, and AI tools.
 
 My areas of interest include cloud infrastructure, Infrastructure as Code, CI/CD automation, container orchestration, AI-assisted automation, and AIOps.
 
