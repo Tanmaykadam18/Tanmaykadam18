@@ -6,8 +6,7 @@ I'm interested in building and automating cloud infrastructure, streamlining sof
 
 Currently, I'm developing an end-to-end **DevOps project**, focusing on application containerization, CI/CD automation, cloud infrastructure provisioning, and Kubernetes deployment.
 
-My technical toolkit includes 
-- AWS, Linux, Docker, Kubernetes, Jenkins, Terraform, Ansible, Git, Bash, Python, and AI tools.
+My technical toolkit includes AWS, Linux, Docker, Kubernetes, Jenkins, Terraform, Ansible, Git, Bash, Python, and AI tools.
 
 My areas of interest include cloud infrastructure, Infrastructure as Code, CI/CD automation, container orchestration, AI-assisted automation, and AIOps.
 
